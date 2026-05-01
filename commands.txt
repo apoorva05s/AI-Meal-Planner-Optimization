@@ -1,0 +1,13 @@
+1) docker compose down -v
+2) docker system prune -a --volumes
+3) docker compose up --build
+//3rd one is the only command required
+//first two are to delete the previous containers, you might not require them because the complete project is error free
+
+
+
+
+next it will take some time to connect then you can go to
+➡ http://localhost:3001  for frontend
+➡ http://localhost:8000 for backend
+➡ http://localhost:8000/docs for API Documentation
